@@ -1,0 +1,8 @@
+Beginner Teaching Task: Write a 3-sentence explanation of what a loop is, using a real-world analogy (like a washing machine or a playlist), aimed at a 10-year-old
+
+
+A op is when something continues to work or doesn't stop working unless there is something else to stop it e.g (a running tap, if you don't close it, the water will continue to run unless if finishes from the source).
+
+A loop is a process of endless movement or working of something (for example, a wristwatch, it will continue to rotate it's hand as long as the battery is working and the watch is not broken).
+
+a loop is doing same thing over again without the aim of stopping unless there is something to stop it. e.g. a song playlist, will continue to play as long as there is a song in it and it won't stop unless you stop it 

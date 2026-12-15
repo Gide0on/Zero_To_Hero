@@ -3,19 +3,17 @@ public class For_loop{
     public static void main(String[] args) {
         Scanner type = new Scanner(System.in);
 
-        int Rows;
-        int Columns;
-        char Symbols;
+        //int Rows;
+        //int Columns;
+        //char Symbols;
         // i declared the variables i want to use here.
 
         System.out.print("Enter Number Rows: ");
-        Rows = type.nextInt(); // i collect the number of rows from the user.
+        int Rows = type.nextInt(); // i collect the number of rows from the user.
 
-        System.out.print("Enter Number of Columns: ");
-        Columns = type.nextInt(); // i collect the number of columns from the user.
-
+        
         System.out.print("Enter a symbol You want to display: ");
-        Symbols = type.next().charAt(0); // i collect the symbol/character of choice the user would like from the user. 
+        char Symbols = type.next().charAt(0); // i collect the symbol/character of choice the user would like from the user. 
 
             
         
